@@ -50,7 +50,6 @@ function atto_html_params_for_js($elementid, $options, $fpoptions) {
             $enablebutton = true;
         }
     }
-    $enablebutton = false;
     return ['enablebutton' => $enablebutton];
 }
 
